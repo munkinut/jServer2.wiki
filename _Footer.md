@@ -1,1 +1,1 @@
-[munki](mailto://warren@munki.net)
+[munki](https://github.com/munkinut)
