@@ -1,1 +1,1 @@
-Welcome to the jServer2 wiki!
+Go to the real .
