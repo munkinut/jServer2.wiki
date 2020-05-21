@@ -1,0 +1,1 @@
+There will soon be an ant script to help you build the server.
