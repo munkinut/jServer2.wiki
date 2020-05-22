@@ -1,7 +1,9 @@
 ### 20200522
 
+* I looked into methods of controlling the server (start, stop and shutdown) and JMX is a likely candidate. For now though, I've instituted a gross, dirty hack with a script that forces a System.exit(0).
 * Have looked at new thread tools, techniques etc and am considering changing synchronized boolean running for something more modern. Semaphores and Locks are possibilities, as are Executors as I understand it so far.
 * There is now a multi-threaded test client that fires commands at the server. It shows that ScriptService is running single-threaded and really needs to be multi-threading.
+* **Update:** I replaced synchronized booleans with AtomicBoolean which is a threadsafe alternative. The ScriptService running single-threaded was not an issue.  The ListenerThread is multi-threaded and has a reference to ScriptService.
 
 ### 20200521
 
