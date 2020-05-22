@@ -1,3 +1,8 @@
+### 20200522
+
+* Have looked at new thread tools, techniques etc and am considering changing synchronized boolean running for something more modern. Semaphores and Locks are possibilities, as are Executors as I understand it so far.
+* There is now a multi-threaded test client that fires commands at the server. It shows that ScriptService is running single-threaded and really needs to be multi-threading.
+
 ### 20200521
 
 * After much work, the server has been rewritten to use Groovy scripted services. To write a service to run on the server, simply create a script in the scripts directory. See the simple example scripts as templates. The rest is up to you.
