@@ -4,7 +4,7 @@ To test the server:
 2. Build the server
 3. Run the server
 4. Make sure there are scripts in the scripts folder
-5. Fire up a telnet client (the Windows telnet client is rubbish. Use puTTY) and connect to localhost port 12321
+5. Fire up a telnet client (the Windows telnet client is rubbish. Use puTTY, and be sure to configure it to use RAW data rather than telnet) and connect to localhost port 12321
 6. Type the name of a script (the scripts are in the scripts directory) with any arguments you want to pass and press Enter
 
      `groovyTest hello kitty`
