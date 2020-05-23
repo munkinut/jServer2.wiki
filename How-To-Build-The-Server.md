@@ -5,18 +5,18 @@
 
     To build:
 
-        `ant clean`
-        `ant dist`
+    `ant clean`
+    `ant dist`
 
     To run the JMX MBean Server:
 
-        `ant run`
+    `ant run`
 
 
 * When running the JMX MBean Server, ant will block waiting for the run task to end.  It will print "Waiting..." to the shell console. jServer is now ready to be managed by jconsole.  In a new shell window:
 
 
-        `jconsole`
+    `jconsole`
 
 
 * The jconsole application (which sits in the <JAVA_HOME>\bin directory) starts up.
