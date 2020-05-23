@@ -1,6 +1,7 @@
 ### 20200523
 
 * I have learned a little bit of JMX and have converted the jServer application into a JMX managed app. It is now started and stopped via the jConsole application that comes with Java. I will give instructions on how to compile, run and manage the application soon. It's not perfect but it's a start.
+* Been thinking about how to stop the server without calling System.exit(0). Maybe some kind of semaphore that causes threads to expire and not restart. Maybe there's an easier way.  The join() method in threads works well in some test applications I've written, but I could only get it to work when the class implements Runnable rather than extends Thread. In jServer2, all of the threads extend class. I might convert them to Runnable.
 
 ### 20200522
 
