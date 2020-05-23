@@ -1,7 +1,8 @@
 ### 20200523
 
 * I have learned a little bit of JMX and have converted the jServer application into a JMX managed app. It is now started and stopped via the jConsole application that comes with Java. I will give instructions on how to compile, run and manage the application soon. It's not perfect but it's a start.
-* Been thinking about how to stop the server without calling System.exit(0). Maybe some kind of semaphore that causes threads to expire and not restart. Maybe there's an easier way.  The join() method in threads works well in some test applications I've written, but I could only get it to work when the class implements Runnable rather than extends Thread. In jServer2, all of the threads extend class. I might convert them to Runnable.
+* Been thinking about how to stop the server without calling System.exit(0). Maybe some kind of semaphore that causes threads to expire and not restart. Maybe there's an easier way.  The join() method in threads works well in some test applications I've written, but I could only get it to work when the class implements Runnable rather than extends Thread. In jServer2, all of the threads extend the Thread class. I might convert them to Runnable.
+* Update: No need to convert them to Runnable. I managed to get join() working. I also was able to start and stop the application repeatedly inside the MBean server using jconsole, and once that was working, I decided to incorporate a forced quit, which attempts to stop() then does a System.exit(0). This also kills the MBean server on which the MXBean is hosted. Once this has happened, you can't use the jconsole to manage the application. The answer is to restart the MBean server then restart the jconsole, then start the application from there.
 
 ### 20200522
 
