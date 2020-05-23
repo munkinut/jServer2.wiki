@@ -1,4 +1,4 @@
-* There is now an ant script to help you build, test and run the server.
+* There is now an ant script to help you build, test and run the server. I will post more details soon.
 
 * Alternatively, the project is an IntelliJ IDEA project, so you can build and run it from there.
 
