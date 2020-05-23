@@ -1,6 +1,10 @@
+### 20200523
+
+* I have learned a little bit of JMX and have converted the jServer application into a JMX managed app. It is now started and stopped via the jConsole application that comes with Java. I will give instructions on how to compile, run and manage the application soon. It's not perfect but it's a start.
+
 ### 20200522
 
-* I looked into methods of controlling the server (start, stop and shutdown) and JMX is a likely candidate. For now though, I've instituted a gross, dirty hack with a script that forces a System.exit(0).
+* I looked into methods of controlling the server (start, stop and restart) and JMX is a likely candidate. For now though, I've instituted a gross, dirty hack with a script that forces a System.exit(0).
 * Have looked at new thread tools, techniques etc and am considering changing synchronized boolean running for something more modern. Semaphores and Locks are possibilities, as are Executors as I understand it so far.
 * There is now a multi-threaded test client that fires commands at the server. It shows that ScriptService is running single-threaded and really needs to be multi-threading.
 * **Update:** I replaced synchronized booleans with AtomicBoolean which is a threadsafe alternative. The ScriptService running single-threaded was not an issue.  The ListenerThread is multi-threaded and has a reference to ScriptService.
