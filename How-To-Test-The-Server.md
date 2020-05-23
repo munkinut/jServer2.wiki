@@ -1,5 +1,3 @@
-### To test the server: 
-
 1. Make sure you've edited the configs in the config directory
 2. Build the server - See **How To Build The Server**
 3. Run the server - See **How To Build The Server**
