@@ -8,4 +8,9 @@
      `groovyTest hello kitty`
 
 7. The script will hopefully run and output a message back to your telnet session. If it does not, check the log which will be reporting on the console, fix it if you can and report the issue on this site. If there is no log output, edit the jserver.logging.properties file in the config directory and restart the server (See **How To Build The Server**)
-8. Compile and run the test client which you'll find in the the test directory of the source tree.
+8. Once the server has serviced your command, it disconnects you. To reconnect (using puTTY), click the icon in the top-left of the window and click "Restart Session".
+8. Compile and run the test client (net.munki.jserver.test.TestClientRunner) which you'll find in the the test directory of the source tree.  There is an ant build task to do this:
+
+    `ant run_test_client`
+
+
